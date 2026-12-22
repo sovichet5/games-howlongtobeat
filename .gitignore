@@ -1,0 +1,29 @@
+# Secrets & credentials (Steam API key / SteamID)
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+
+# Generated spreadsheets, temp Excel lock files & local cache
+hltb_cache.json
+*.xlsx
+*.csv
+~$*.xlsx
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
